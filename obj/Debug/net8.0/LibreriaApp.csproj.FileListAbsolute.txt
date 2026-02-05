@@ -1,0 +1,14 @@
+C:\Código\Libreria\bin\Debug\net8.0\LibreriaApp.exe
+C:\Código\Libreria\bin\Debug\net8.0\LibreriaApp.dll
+C:\Código\Libreria\bin\Debug\net8.0\LibreriaApp.deps.json
+C:\Código\Libreria\bin\Debug\net8.0\LibreriaApp.runtimeconfig.json
+C:\Código\Libreria\bin\Debug\net8.0\LibreriaApp.pdb
+C:\Código\Libreria\obj\Debug\net8.0\LibreriaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Código\Libreria\obj\Debug\net8.0\LibreriaApp.AssemblyInfoInputs.cache
+C:\Código\Libreria\obj\Debug\net8.0\LibreriaApp.AssemblyInfo.cs
+C:\Código\Libreria\obj\Debug\net8.0\LibreriaApp.csproj.CoreCompileInputs.cache
+C:\Código\Libreria\obj\Debug\net8.0\LibreriaApp.dll
+C:\Código\Libreria\obj\Debug\net8.0\refint\LibreriaApp.dll
+C:\Código\Libreria\obj\Debug\net8.0\LibreriaApp.pdb
+C:\Código\Libreria\obj\Debug\net8.0\LibreriaApp.genruntimeconfig.cache
+C:\Código\Libreria\obj\Debug\net8.0\ref\LibreriaApp.dll
